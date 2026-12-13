@@ -1,0 +1,7 @@
+service-account*.json
+*.json
+!tests/fixtures/*.json
+.env
+__pycache__/
+*.pyc
+.venv/

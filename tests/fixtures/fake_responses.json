@@ -1,0 +1,108 @@
+{
+ "overall_date": {
+  "rows": [
+   {
+    "keys": [
+     "2026-11-01"
+    ],
+    "clicks": 10,
+    "impressions": 1000
+   },
+   {
+    "keys": [
+     "2026-11-02"
+    ],
+    "clicks": 5,
+    "impressions": 500
+   },
+   {
+    "keys": [
+     "2026-10-31"
+    ],
+    "clicks": 4,
+    "impressions": 400
+   }
+  ]
+ },
+ "ai_date": {
+  "rows": [
+   {
+    "keys": [
+     "2026-11-01"
+    ],
+    "clicks": 1,
+    "impressions": 100
+   },
+   {
+    "keys": [
+     "2026-11-02"
+    ],
+    "clicks": 0,
+    "impressions": 50
+   }
+  ]
+ },
+ "ai_page": {
+  "rows": [
+   {
+    "keys": [
+     "https://example.com/a/"
+    ],
+    "clicks": 1,
+    "impressions": 150
+   },
+   {
+    "keys": [
+     "https://example.com/b/"
+    ],
+    "clicks": 0,
+    "impressions": 10
+   },
+   {
+    "keys": [
+     "https://example.com/gone/"
+    ],
+    "clicks": 0,
+    "impressions": 3
+   }
+  ]
+ },
+ "overall_page": {
+  "rows": [
+   {
+    "keys": [
+     "https://example.com/a/"
+    ],
+    "clicks": 10,
+    "impressions": 1500
+   },
+   {
+    "keys": [
+     "https://example.com/b/"
+    ],
+    "clicks": 5,
+    "impressions": 40
+   }
+  ]
+ },
+ "branded": {
+  "rows": [
+   {
+    "keys": [
+     "example",
+     "BRANDED"
+    ],
+    "clicks": 3,
+    "impressions": 10
+   },
+   {
+    "keys": [
+     "how to x",
+     "NON_BRANDED"
+    ],
+    "clicks": 7,
+    "impressions": 990
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+google-auth>=2.0
+requests>=2.0
+# only for load_to_bigquery.py:
+# google-cloud-bigquery>=3.0
