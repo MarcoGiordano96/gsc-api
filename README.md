@@ -1,9 +1,9 @@
-# gsc-ai-api-tutorial
+# gsc-api
 
 Small Python scripts for the Google Search Console API features released in late 2026:
 the `generativeAi` scope (AI Overviews / AI Mode clicks and impressions), AI share by page, device and country,
 `brandedClassification`, and `filterLists`. Companion code for the article
-[The GSC API In 2026](https://seotistics.com/search-console-api-2026/) <!-- TO BE CONFIRMED: final article URL, update before publishing -->.
+[The GSC API In 2026](https://seotistics.com/search-console-api-2026/).
 
 Read-only: every script uses the `webmasters.readonly` scope. Nothing writes to Search Console.
 
